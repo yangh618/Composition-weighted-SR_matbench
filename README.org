@@ -1,0 +1,98 @@
+#+options: ':nil *:t -:t ::t <:t H:3 \n:nil ^:t arch:headline
+#+options: author:t broken-links:nil c:nil creator:nil
+#+options: d:(not "LOGBOOK") date:t e:t email:nil expand-links:t f:t
+#+options: inline:t num:t p:nil pri:nil prop:nil stat:t tags:t
+#+options: tasks:t tex:t timestamp:t title:t toc:t todo:t |:t
+#+title: Composition-Weighted Symbolic Regression: Matbench tasks
+#+date: <2026-05-02 Sat>
+#+author: Huang Yang
+#+email: hyhy123.cn@gmail.com
+#+language: en
+#+select_tags: export
+#+exclude_tags: noexport
+#+creator: Emacs 30.2 (Org mode 9.7.11)
+#+cite_export:
+
+* CWSR (Matbench tasks)
+
+Composition-Weighted Symbolic Regression discovers interpretable formulas for materials properties from chemical compositions (Matbench tasks).
+
+** Setup
+
+#+begin_src bash
+conda env create -f environment.yml
+conda activate cwsr
+#+end_src
+
+** Quick Run
+
+#+begin_src bash
+./run.sh
+#+end_src
+
+** Discovered Expressions
+
+| Task | Expression |
+|------+------------|
+| Band gap | ~x1·exp(-exp(Max(x2, Min(x0, x1))))~ |
+| Metal classification | ~exp(Min(-x0, x2))^(exp(-sqrt(exp(x1)))·Min(exp(x0+x2), exp(x1-x2)))~ |
+| Glass formation | ~exp((1 - exp(x0)^Min(x0, x2))·exp(-x1))~ |
+
+** Usage
+
+#+begin_src bash
+python run_tisr.py --task matbench_expt_gap --fold -1 --var_count 3
+#+end_src
+
+** To reproduce the results
+
+*** CWSR (full set)
+
+#+begin_src bash
+# Step 1: Run symbolic regression (full dataset, fold=-1)
+cd experiments/expt_gap/fullset
+sbatch tisr.slurm          # or: bash ../../../run_tisr.sh
+
+# Step 2: Evaluate & refine weights
+bash eval.sh
+
+# Step 3: Explore results in notebooks
+# applications_gap.ipynb, applications_metal.ipynb, applications_glass.ipynb
+#+end_src
+
+*** CWSR
+
+#+begin_src bash
+# Run applications_gap.ipynb
+#+end_src
+
+*** Darwin
+
+Setup: follow the Darwin git page, then download the model.
+
+#+begin_src bash
+cd experiments/expt_gap/refs/Darwin
+# Run inference.ipynb
+#+end_src
+
+*** Crabnet
+
+Setup: follow the CrabNet git page.
+
+#+begin_src bash
+cd experiments/expt_gap/refs/CrabNet
+python matbench_crabnet.py
+#+end_src
+
+*** Modnet
+
+Setup: follow the ModNet git page.
+
+#+begin_src bash
+cd experiments/expt_gap/refs/ModNet/modnet
+# Run composition_example.ipynb
+#+end_src
+
+** License
+
+MIT

@@ -1,0 +1,57 @@
+Running TISR evaluation...
+2026-04-27 01:32:25 INFO     Initialized benchmark 'matbench_v0.1' with 13 tasks: 
+['matbench_dielectric',
+ 'matbench_expt_gap',
+ 'matbench_expt_is_metal',
+ 'matbench_glass',
+ 'matbench_jdft2d',
+ 'matbench_log_gvrh',
+ 'matbench_log_kvrh',
+ 'matbench_mp_e_form',
+ 'matbench_mp_gap',
+ 'matbench_mp_is_metal',
+ 'matbench_perovskites',
+ 'matbench_phonons',
+ 'matbench_steels']
+2026-04-27 01:32:25 INFO     Loading dataset 'matbench_glass'...
+2026-04-27 01:32:25 INFO     Dataset 'matbench_glass loaded.
+2026-04-27 01:32:25 INFO     Initialized benchmark 'matbench_v0.1' with 13 tasks: 
+['matbench_dielectric',
+ 'matbench_expt_gap',
+ 'matbench_expt_is_metal',
+ 'matbench_glass',
+ 'matbench_jdft2d',
+ 'matbench_log_gvrh',
+ 'matbench_log_kvrh',
+ 'matbench_mp_e_form',
+ 'matbench_mp_gap',
+ 'matbench_mp_is_metal',
+ 'matbench_perovskites',
+ 'matbench_phonons',
+ 'matbench_steels']
+2026-04-27 01:32:25 INFO     Loading dataset 'matbench_glass'...
+2026-04-27 01:32:25 INFO     Dataset 'matbench_glass loaded.
+Refining weights...
+Refining expression 0: exp((-Max(x1, x2) + Min(x0, x1))*exp(-exp(Min(x0, x1))))
+Best MAE for expression 0: 0.162400
+Refining expression 1: exp((x1 - exp(x1))*exp(-2*Min(x0, x2)))
+Best MAE for expression 1: 0.162927
+Refining expression 2: exp(exp(-exp(Min(x0, x1)))*Min(x0, -Max(x0, x1) + Min(x1, x2)))
+Best MAE for expression 2: 0.164859
+Refining expression 3: exp(exp(-exp(Min(x1, x2)))*Min(x0, x1 - Max(x0, x1)))
+Best MAE for expression 3: 0.171055
+Refining expression 4: -Min(x0, x1*x2) + Min(x1*x2, exp(x0))
+Best MAE for expression 4: 0.170425
+Refining expression 5: exp(exp(-exp(Min(x1, x2)))*Min(x0, -Max(x0, x1) + Min(x0, x1)))
+Best MAE for expression 5: 0.163922
+Refining expression 6: exp(exp(-exp(Min(x0, x1)))*Min(x0, -Max(x1, x2) + Min(x0, x2)))
+Best MAE for expression 6: 0.161505
+Refining expression 7: Min(x1*x2, exp(x0)) - Min(x0, x1*x2, exp(x0))
+Best MAE for expression 7: 0.166149
+Refining expression 8: exp(exp(-exp(Min(x0, x2)))*Min(x0, -x1 + Min(x0, x2)))
+Best MAE for expression 8: 0.168781
+Refining expression 9: exp((-Max(x0, x2) + Min(x0, x1))*exp(-exp(Min(x0, x2))))
+Best MAE for expression 9: 0.165287
+Test accuracy: 80.28%
+Test MAE: 0.197699
+TISR evaluation completed!

@@ -1,0 +1,10 @@
+{"time":"2026-04-14T01:47:12.808753746-05:00","level":"INFO","msg":"main: starting server","port-filename":"/tmp/tmpt3cx12zc/port-814653.txt","pid":814653,"detached":false,"idle-timeout":600000000000,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2026-04-14T01:47:12.809594487-05:00","level":"INFO","msg":"server: will exit if parent process dies","ppid":814653}
+{"time":"2026-04-14T01:47:12.809590816-05:00","level":"INFO","msg":"server: accepting connections","addr":{"Name":"/tmp/wandb-814653-816398-840636632/socket","Net":"unix"}}
+{"time":"2026-04-14T01:47:12.970237901-05:00","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(@)"}
+{"time":"2026-04-14T01:47:12.978617472-05:00","level":"INFO","msg":"handleInformInit: received","streamId":"n4s49263","id":"1(@)"}
+{"time":"2026-04-14T01:47:13.227873972-05:00","level":"INFO","msg":"handleInformInit: stream started","streamId":"n4s49263","id":"1(@)"}
+{"time":"2026-04-14T07:33:33.07178711-05:00","level":"INFO","msg":"connection: closing","id":"1(@)"}
+{"time":"2026-04-14T07:33:33.071994369-05:00","level":"INFO","msg":"connection: closed successfully","id":"1(@)"}
+{"time":"2026-04-14T07:33:33.072006579-05:00","level":"INFO","msg":"connection: ManageConnectionData: connection closed","id":"1(@)"}
+{"time":"2026-04-14T07:33:33.18139465-05:00","level":"INFO","msg":"server: parent process exited, terminating service process"}

@@ -1,0 +1,4 @@
+Running TISR with all available options...
+fold_03
+slurmstepd: error: *** JOB 4787 ON amax CANCELLED AT 2026-03-17T08:57:28 ***
+slurmstepd: error: Detected 1 oom_kill event in StepId=4787.batch. Some of the step tasks have been OOM Killed.
